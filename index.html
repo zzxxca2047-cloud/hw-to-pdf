@@ -68,9 +68,12 @@
       <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Alexandria:wght@400;600;700&family=Outfit:wght@400;600;700&display=swap">
     </noscript>
 
-    <!-- Google Analytics - Deferred after page load -->
+    <!-- Google Analytics - Deferred heavily to avoid TBT -->
     <script>
-      window.addEventListener('load', function() {
+      let gtagLoaded = false;
+      const loadGtag = function() {
+        if (gtagLoaded) return;
+        gtagLoaded = true;
         var s = document.createElement('script');
         s.src = 'https://www.googletagmanager.com/gtag/js?id=G-KT5D1MBWJ1';
         s.async = true;
@@ -81,19 +84,23 @@
           gtag('js', new Date());
           gtag('config', 'G-KT5D1MBWJ1');
         };
-      });
+      };
+      
+      const interactionEvents = ['mousemove', 'scroll', 'touchstart', 'click'];
+      interactionEvents.forEach(evt => window.addEventListener(evt, loadGtag, { once: true }));
+      setTimeout(loadGtag, 8500); // Fallback
     </script>
     <title>أدوات PDF مجانية | تحويل الصور إلى PDF، دمج وفصل الملفات</title>
     <script type="module" crossorigin src="/hw-to-pdf/assets/chunk-CcdRbIIE.js"></script>
     <script type="module" crossorigin src="/hw-to-pdf/assets/preload-helper-D3w4zupk.js"></script>
     <script type="module" crossorigin src="/hw-to-pdf/assets/jsx-runtime-1g_ruwHX.js"></script>
-    <script type="module" crossorigin src="/hw-to-pdf/assets/sortable.esm-vHM-279P.js"></script>
-    <script type="module" crossorigin src="/hw-to-pdf/assets/SeoContent-b-E2G-gr.js"></script>
     <script type="module" crossorigin src="/hw-to-pdf/assets/download-Dk77tifa.js"></script>
     <script type="module" crossorigin src="/hw-to-pdf/assets/file-image-BdFIi4Mk.js"></script>
-    <script type="module" crossorigin src="/hw-to-pdf/assets/trash-2-Cmkmqu0z.js"></script>
-    <script type="module" crossorigin src="/hw-to-pdf/assets/x-CJUHn0Lm.js"></script>
-    <script type="module" crossorigin src="/hw-to-pdf/assets/main-DUMl3hCp.js"></script>
+    <script type="module" crossorigin src="/hw-to-pdf/assets/share-2-CHoXv0qB.js"></script>
+    <script type="module" crossorigin src="/hw-to-pdf/assets/react-dom-ChscF-ZZ.js"></script>
+    <script type="module" crossorigin src="/hw-to-pdf/assets/useLocalStorage-BHbgi815.js"></script>
+    <script type="module" crossorigin src="/hw-to-pdf/assets/translations-D5ZsEm8H.js"></script>
+    <script type="module" crossorigin src="/hw-to-pdf/assets/main-CJJwAfE6.js"></script>
     <link rel="stylesheet" crossorigin href="/hw-to-pdf/assets/main-CqGEEaJI.css">
   <link rel="manifest" href="/hw-to-pdf/manifest.webmanifest"><script id="vite-plugin-pwa:inline-sw">if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/hw-to-pdf/sw.js', { scope: '/hw-to-pdf/' })})}</script></head>
   <body>
