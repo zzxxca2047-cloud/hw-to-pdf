@@ -62,7 +62,11 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Alexandria:wght@400;600;700&family=Outfit:wght@400;600;700&display=swap">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Alexandria:wght@400;600;700&family=Outfit:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Alexandria:wght@400;600;700&family=Outfit:wght@400;600;700&display=swap" media="print" onload="this.media='all'">
+    <noscript>
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Alexandria:wght@400;600;700&family=Outfit:wght@400;600;700&display=swap">
+    </noscript>
 
     <!-- Google Analytics - Deferred after page load -->
     <script>
@@ -91,7 +95,7 @@
     <script type="module" crossorigin src="/hw-to-pdf/assets/x-CJUHn0Lm.js"></script>
     <script type="module" crossorigin src="/hw-to-pdf/assets/main-Btv0OIRl.js"></script>
     <link rel="stylesheet" crossorigin href="/hw-to-pdf/assets/main-CqGEEaJI.css">
-  <link rel="manifest" href="/hw-to-pdf/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/hw-to-pdf/registerSW.js"></script></head>
+  <link rel="manifest" href="/hw-to-pdf/manifest.webmanifest"><script id="vite-plugin-pwa:inline-sw">if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/hw-to-pdf/sw.js', { scope: '/hw-to-pdf/' })})}</script></head>
   <body>
     <noscript>أداة مجانية لتحويل الصور إلى PDF ودمج وفصل الملفات. يرجى تفعيل الجافا سكريبت (JavaScript) لاستخدام الأداة بالكامل.</noscript>
     <!-- Start Single Page Apps for GitHub Pages -->
