@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/x-icon" href="/hw-to-pdf/favicon.ico" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#ffffff" />
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -17,7 +17,7 @@
     
     <!-- Open Graph / WhatsApp / Facebook -->
     <meta property="og:site_name" content="HW to PDF Tools" />
-    <meta name="application-name" content="HW to PDF Tools" />
+    <meta name="application-name" content="HW to PDF Tools - أدوات PDF مجانية" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://zzxxca2013-hash.github.io/hw-to-pdf/" />
     <meta property="og:title" content="أدوات PDF | تحويل الصور، دمج، وفصل الملفات" />
@@ -82,31 +82,37 @@
     }]
     </script>
 
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-KT5D1MBWJ1"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-    
-      gtag('config', 'G-KT5D1MBWJ1');
-    </script>
-
+    <!-- Google Fonts - Non-render-blocking preload -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Inter:wght@400;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Inter:wght@400;600&display=swap"></noscript>
+
+    <!-- Google Analytics - Deferred after page load -->
+    <script>
+      window.addEventListener('load', function() {
+        var s = document.createElement('script');
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-KT5D1MBWJ1';
+        s.async = true;
+        document.head.appendChild(s);
+        s.onload = function() {
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-KT5D1MBWJ1');
+        };
+      });
+    </script>
     <title>أدوات PDF مجانية | تحويل الصور إلى PDF، دمج وفصل الملفات</title>
-    <script type="module" crossorigin src="/hw-to-pdf/assets/chunk-CcdRbIIE.js"></script>
-    <script type="module" crossorigin src="/hw-to-pdf/assets/preload-helper-D3w4zupk.js"></script>
-    <script type="module" crossorigin src="/hw-to-pdf/assets/jsx-runtime-1g_ruwHX.js"></script>
-    <script type="module" crossorigin src="/hw-to-pdf/assets/download-Dk77tifa.js"></script>
-    <script type="module" crossorigin src="/hw-to-pdf/assets/file-image-BdFIi4Mk.js"></script>
-    <script type="module" crossorigin src="/hw-to-pdf/assets/share-2-CHoXv0qB.js"></script>
-    <script type="module" crossorigin src="/hw-to-pdf/assets/react-dom-ChscF-ZZ.js"></script>
-    <script type="module" crossorigin src="/hw-to-pdf/assets/useLocalStorage-BHbgi815.js"></script>
-    <script type="module" crossorigin src="/hw-to-pdf/assets/translations-D5ZsEm8H.js"></script>
-    <script type="module" crossorigin src="/hw-to-pdf/assets/main-CszqcOfH.js"></script>
-    <link rel="stylesheet" crossorigin href="/hw-to-pdf/assets/main-B66OUkBL.css">
+    <script type="module" crossorigin src="/hw-to-pdf/assets/rolldown-runtime-Ds3Pkvae.js"></script>
+    <script type="module" crossorigin src="/hw-to-pdf/assets/pdf-creator-Cssz8jx4.js"></script>
+    <script type="module" crossorigin src="/hw-to-pdf/assets/dnd-DdPIvp_7.js"></script>
+    <script type="module" crossorigin src="/hw-to-pdf/assets/vendor-CQv7n2Cn.js"></script>
+    <script type="module" crossorigin src="/hw-to-pdf/assets/useLocalStorage-CJALRsA1.js"></script>
+    <script type="module" crossorigin src="/hw-to-pdf/assets/translations-EAux3ik9.js"></script>
+    <script type="module" crossorigin src="/hw-to-pdf/assets/main-DPCwqVU4.js"></script>
+    <link rel="stylesheet" crossorigin href="/hw-to-pdf/assets/vendor-sg0yWRLc.css">
+    <link rel="stylesheet" crossorigin href="/hw-to-pdf/assets/main-7q7qArDU.css">
   <link rel="manifest" href="/hw-to-pdf/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/hw-to-pdf/registerSW.js"></script></head>
   <body>
     <noscript>أداة مجانية لتحويل الصور إلى PDF ودمج وفصل الملفات. يرجى تفعيل الجافا سكريبت (JavaScript) لاستخدام الأداة بالكامل.</noscript>
