@@ -72,6 +72,39 @@
       <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Alexandria:wght@400;700&family=Outfit:wght@700&display=swap">
     </noscript>
 
+    <!-- Critical CSS for FCP -->
+    <style>
+      :root {
+        --primary-color: #4f46e5;
+        --bg-color: #f8fafc;
+        --text-main: #0f172a;
+        --radius: 24px;
+        --gradient-bg: radial-gradient(circle at top left, #f1f5f9 0%, #e2e8f0 100%);
+      }
+      [data-theme='dark'] {
+        --bg-color: #0f172a;
+        --text-main: #f8fafc;
+        --gradient-bg: radial-gradient(circle at top left, #0f172a 0%, #020617 100%);
+      }
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Inter', system-ui, -apple-system, sans-serif;
+        background: var(--gradient-bg);
+        background-attachment: fixed;
+        min-height: 100vh;
+        color: var(--text-main);
+      }
+      .container { max-width: 900px; margin: 0 auto; padding: 1rem; }
+      .glass-panel {
+        background: rgba(255, 255, 255, 0.85);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.8);
+        border-radius: var(--radius);
+      }
+    </style>
+
     <!-- Google Analytics - Deferred heavily to avoid TBT -->
     <script>
       let gtagLoaded = false;
@@ -101,7 +134,7 @@
     <script type="module" crossorigin src="/hw-to-pdf/assets/ui-CG_pGaq9.js"></script>
     <script type="module" crossorigin src="/hw-to-pdf/assets/useLocalStorage-CMz076Qc.js"></script>
     <script type="module" crossorigin src="/hw-to-pdf/assets/translations-lk9__CvW.js"></script>
-    <script type="module" crossorigin src="/hw-to-pdf/assets/main-O8of_Prv.js"></script>
+    <script type="module" crossorigin src="/hw-to-pdf/assets/main-DZ655NPk.js"></script>
     <link rel="stylesheet" crossorigin href="/hw-to-pdf/assets/vendor-sg0yWRLc.css">
     <link rel="stylesheet" crossorigin href="/hw-to-pdf/assets/main-CWCLf2Iv.css">
   <link rel="manifest" href="/hw-to-pdf/manifest.webmanifest"><script id="vite-plugin-pwa:inline-sw">if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/hw-to-pdf/sw.js', { scope: '/hw-to-pdf/' })})}</script></head>
